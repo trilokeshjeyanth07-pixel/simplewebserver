@@ -94,7 +94,7 @@ httpd.serve_forever()
 webpage
 ![alt text](image.png)
 serverpage
-![alt text](image-1.png)
+![alt text](image-2.png)
 
 ## RESULT:
 The program for implementing simple webserver is executed successfully.
